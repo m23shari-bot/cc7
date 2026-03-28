@@ -3,38 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>الاستحواذ على الأسطورة</title>
+    <title>بدلة كريستيانو الحصرية | Vision-Landing-Pro</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
     <style>
-        /* جميع التنسيقات محصورة هنا لضمان عدم ظهورها كنص */
-        body { background-color: #000; color: #fff; font-family: sans-serif; overflow-x: hidden; }
+        body { background-color: #000; color: #fff; font-family: 'Cairo', sans-serif; overflow-x: hidden; }
         .gold-text { color: #D4AF37; }
+        .gold-bg { background: #D4AF37; color: #000; }
+        .card { background: #0a0a0a; border: 1px solid #1a1a1a; border-radius: 20px; transition: 0.3s; }
+        .card:hover { border-color: #D4AF37; }
+        input, textarea { background: #111 !important; border: 1px solid #333 !important; color: white !important; }
         .gold-border { border: 1px solid #D4AF37; }
-        .btn-gold { background: #D4AF37; color: #000; font-weight: bold; border-radius: 50px; }
-        .wallet-box { background: #111; border-radius: 15px; padding: 20px; margin: 20px 0; border: 1px solid #333; }
     </style>
 </head>
-<body>
+<body class="p-4 md:p-8">
 
-    <div class="max-w-md mx-auto p-6 text-center">
-        <header class="py-10">
-            <h1 class="text-5xl font-extrabold mb-4">الاستحواذ<br><span class="gold-text">على الأسطورة</span></h1>
-            <p class="text-gray-400">بدلة كريستيانو رونالدو الرقمية الحصرية</p>
+    <div class="max-w-md mx-auto">
+        <header class="text-center py-10">
+            <h1 class="text-5xl font-black mb-2 tracking-tighter">الاستحواذ</h1>
+            <h2 class="text-4xl font-bold gold-text uppercase">على الأسطورة</h2>
+            <div class="h-1 w-20 bg-yellow-600 mx-auto mt-4 rounded-full"></div>
+            <p class="mt-6 text-gray-400 text-sm leading-relaxed px-4">الإصدار الرقمي الحصري المحدود (1/1)</p>
         </header>
 
-        <div class="wallet-box">
-            <h2 class="gold-text text-xl mb-4 font-bold">مركز الدفع المعتمد</h2>
-            <p class="text-sm text-gray-500 mb-2">شبكة الإيداع: USDT-trc20</p>
-            
-            <div class="bg-black p-3 rounded border border-gray-800 mb-4">
-                <p id="wallet" class="text-xs break-all text-yellow-100">TRSf1jCUZ3yFjAKER3o5GEKPXxV4FPa7No</p>
+        <div class="card p-2 mb-8 border border-yellow-900/50">
+            <div class="rounded-xl overflow-hidden aspect-square border border-zinc-800">
+                <img src="https://i.ibb.co/5RzC6N8/image-4.png" alt="The Legend's Digital Suit" class="w-full h-full object-cover">
             </div>
-
-            <button onclick="copyToClipboard()" id="copyBtn" class="btn-gold w-full py-3 hover:opacity-90 transition">
-                نسخ عنوان المحفظة
-            </button>
         </div>
 
+        <div class="grid grid-cols-2 gap-3 mb-10">
+            <div class="card p-4 text-center">
+                <div class="text-2xl mb-2">💎</div>
+                <p class="gold-text font-bold text-sm">ندرة مطلقة</p>
+                <p class="text-[10px] text-gray-500 mt-1">نسخة واحدة عالمياً</p>
+            </div>
+            <div class="card p-4 text-center">
+                <div class="text-2xl mb-2">⚽</div>
+                <p class="gold-text font-bold text-sm">تصميم CR7</p>
+                <p class="text-[10px] text-gray-500 mt-1">بصمة الأسطورة</p>
+            </div>
+        </div>
+
+        <div class="card p-6 border-yellow-900/40 shadow-2xl mb-10">
+            <h3 class="text-center font-bold text-xl mb-6 gold-text">مركز الدفع الآمن</h3>
+            
+            <div class="space-y-4 mb-6 text-sm px-2">
+                <div class="flex justify-between border-b border-zinc-800 pb-2">
+                    <span class="text-gray-500">الشبكة:</span>
+                    <span class="font-bold text-yellow-500">TRC20 (Tether)</span>
+                </div>
+                <div class="flex justify-between border-b border-zinc-800 pb-2">
+                    <span class="text-gray-500">العملة:</span>
+                    <span class="font-bold">USDT</span>
+                </div>
+            </div>
+
+            <div class="bg-black p-4 rounded-xl border border-zinc-800 text-center mb-6">
+                <p class="text-[10px] text-gray-600 mb-2 uppercase">Wallet Address</p>
+                <code id="wallet" class="text-[10px] text-yellow-100 block mb-5 break-all font-mono">TRSf1jCUZ3yFjAKER3o5GEKPXxV4FPa7No</code>
+                
+                <button onclick="copyToClipboard()" id="copyBtn" class="gold-bg w-full py-4 rounded-xl font-black text-lg active:scale-95 transition-all">
+                    نسخ عنوان المحفظة
+                </button>
+            </div>
+        </div>
+
+        <div class="card p-6 mb-10">
+            <h3 class="text-center font-bold mb-6 text-gray-300">تأكيد الاستحواذ</h3>
+            <form class="space-y-4">
+                <input type="text" placeholder="الاسم الكامل" class="w-full p-3 rounded-lg outline-none">
+                <input type="text" placeholder="معرّف المعاملة (TxID)" class="w-full p-3 rounded-lg outline-none">
+                <button type="button" class="w-full py-3 border border-zinc-700 rounded-lg text-sm text-gray-400 hover:text-white transition">
+                    إرسال تأكيد الدفع
+                </button>
+            </form>
+        </div>
+
+        <footer class="text-center pb-12">
+            <p class="text-gray-600 text-[10px]">حقوق الملكية محفوظة © 2026</p>
+            <p class="gold-text font-bold tracking-widest text-sm mt-1 uppercase">Vision-Landing-Pro</p>
+        </footer>
+    </div>
+
+    <script>
+        function copyToClipboard() {
+            const walletText = "TRSf1jCUZ3yFjAKER3o5GEKPXxV4FPa7No";
+            navigator.clipboard.writeText(walletText).then(() => {
+                const btn = document.getElementById('copyBtn');
+                btn.innerText = "تم النسخ بنجاح ✅";
+                btn.style.background = "#ffffff"; btn.style.color = "#000";
+                setTimeout(() => {
+                    btn.innerText = "نسخ عنوان المحفظة";
+                    btn.style.background = "#D4AF37"; btn.style.color = "#000";
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
         <footer class="mt-20 text-gray-600 text-xs">
             <p>حقوق الملكية محفوظة © 2026</p>
             <p class="font-bold">Vision-Landing-Pro</p>
